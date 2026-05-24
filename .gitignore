@@ -1,0 +1,14 @@
+.venv/
+.idea/
+__pycache__/
+screenshots/
+reports/
+
+*.pyc
+*.log
+
+.pytest_cache/
+htmlcov/
+
+.DS_Store
+Thumbs.db
